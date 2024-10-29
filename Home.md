@@ -7,3 +7,4 @@
 ## Project Management
 [Changelog](https://github.com/voreen-project/voreen/blob/main/voreen/Changelog.txt)  
 [RegressionTests](regressiontests)
+[Release](release)
