@@ -1,5 +1,3 @@
-# OpenGL Context Management
-
 First of all, Qt5 uses `QOpenGLWidget` instead of `QGLWidget` which was common up to Qt4.
 Since we are forced to use one or the other, we need to take Qt's own OpenGL context management into account.
 However, 'context management' in terms of Qt is exaggerated, because Qt switches contexts whenever it thinks it should be done.
