@@ -1,3 +1,10 @@
+This is the official documentation of Voreen (Volume Rendering Engine).
+
+## Usage
+[Getting started](getting-started)
+[Build instructions](build-instructions)
+[Tutorials](tutorials)
+
 ## Coding
 [Voreen Coding Guidelines](coding-guidelines)  
 [OpenGL State Guidelines](opengl-state-guidelines)  
