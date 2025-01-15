@@ -1,4 +1,4 @@
-### Linking Layers
+## Linking Layers
 
 ![nwe_linking_buttons](https://github.com/user-attachments/assets/b16a0029-7452-46c1-bab4-f64be4d9009c)
 
@@ -17,7 +17,7 @@ Normally only properties of the same type can be linked. Properties of different
 be linked. An exception are properties that can be converted. For example, an integer property can be linked to a bool 
 property by simple casting. 
 
-#### General Linking
+### General Linking
 
 ![nwe_general_linking](https://github.com/user-attachments/assets/4b51258e-2f8f-4312-b5df-0e5ab114a4e7)
 
@@ -40,7 +40,7 @@ all changes will be discarded.
 To keep the layer from becoming cluttered, the most common property links (i.e., camera and render size links) are hidden.
 They can be shown by clicking on the first two buttons. The third button simply deletes all existing property links.
 
-#### Camera Linking
+### Camera Linking
 
 ![nwe_camera_linking](https://github.com/user-attachments/assets/fcf8e6dc-54a9-4bb2-9083-15af110774fa)
 
@@ -56,7 +56,7 @@ The last button simply removes all camera property links.
 
 All these actions can also be used on a selection of processors using the context menu.
 
-#### Render Size Linkin 
+### Render Size Linkin 
 
 ![nwe_rendersize_linking](https://github.com/user-attachments/assets/fb2b1f49-409a-4d02-9bed-352aa2841037)
 
@@ -64,7 +64,7 @@ This layer was designed to get an easy management of render size links. All rend
 
 ![nwe_camera_buttons](https://github.com/user-attachments/assets/c87d2fae-bb9d-4383-a7a2-0bd25c84b749)
 
-Like in the [Camera Layer](#camera-linking) the first button controls the auto linking. If it is enabled each render port of a new processor will be linked automatically. If the linking cannot be done automatically the user will be informed by a warning in the debug console.
+Like in the [Camera Layer](getting-started#camera-linking) the first button controls the auto linking. If it is enabled each render port of a new processor will be linked automatically. If the linking cannot be done automatically the user will be informed by a warning in the debug console.
 
 The second button links all render size properties manually.
 
