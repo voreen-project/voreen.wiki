@@ -156,7 +156,7 @@ to the name.
 ![nwe_properties](https://github.com/user-attachments/assets/8fc85921-97d1-4717-820b-43347c1e1c03)
 
 
-_Properties_ of a processor are displayed by simple white rectangles with the property's name and its type written on them. To learn more about properties and how to interact with them, see [Linking Layers](#linking-layers).
+_Properties_ of a processor are displayed by simple white rectangles with the property's name and its type written on them. To learn more about properties and how to interact with them, see [Linking Layers](linking-layers#linking-layers).
 
 #### Connections
 
