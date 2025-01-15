@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Data Flow Concept
 
 The design of the Voreen framework revolves around the concept of data-flow networks.
