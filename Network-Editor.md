@@ -32,7 +32,7 @@ dialog will pop up.
 
 In this dialog all properties of the two processors and their ports can be seen. By clicking a property and dragging the
 appearing arrow to a property of the other processor a new link can be created. The color of the arrow indicates if a 
-link between these properties is possible (see [Connection](#connections)). If the dialog is not closed via the ok button 
+link between these properties is possible (see [Connection](getting-started#connections)). If the dialog is not closed via the ok button 
 all changes will be discarded.
 
 ![nwe_general_buttons](https://github.com/user-attachments/assets/d079d885-33ec-4152-89ef-42066040432f)
