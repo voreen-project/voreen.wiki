@@ -2,7 +2,7 @@
 
 ![nwe_linking_buttons](https://github.com/user-attachments/assets/b16a0029-7452-46c1-bab4-f64be4d9009c)
 
-Beside the [Data Flow Layer](#data-flow-layer) this layer is the second main layer. It is divided into three sub layers,
+Beside the [Data Flow Layer](getting-started#data-flow-layer) this layer is the second main layer. It is divided into three sub layers,
 which are explained beneath. All sub layers allow linking of properties.
 
 ![nwe_property_links](https://github.com/user-attachments/assets/3675b187-5a14-443d-81b5-a77a553412b0)
