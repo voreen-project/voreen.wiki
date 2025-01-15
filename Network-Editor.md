@@ -60,11 +60,11 @@ All these actions can also be used on a selection of processors using the contex
 
 ![nwe_rendersize_linking](https://github.com/user-attachments/assets/fb2b1f49-409a-4d02-9bed-352aa2841037)
 
-This layer was designed to get an easy management of render size links. All render ports with a size origin property or size receive property are highlighted in this layer. Origins are red and receiver are green. Like connecting ports in the[Data Flow Layer](#data-flow-layer) two properties can be linked. A render size link should always go from an origin to a receiver (red to green). It is also possible to connect origin with origin and receiver with receiver. Connections from receiver to origin are not possible.
+This layer was designed to get an easy management of render size links. All render ports with a size origin property or size receive property are highlighted in this layer. Origins are red and receiver are green. Like connecting ports in the[Data Flow Layer](getting-started#data-flow-layer) two properties can be linked. A render size link should always go from an origin to a receiver (red to green). It is also possible to connect origin with origin and receiver with receiver. Connections from receiver to origin are not possible.
 
 ![nwe_camera_buttons](https://github.com/user-attachments/assets/c87d2fae-bb9d-4383-a7a2-0bd25c84b749)
 
-Like in the [Camera Layer](getting-started#camera-linking) the first button controls the auto linking. If it is enabled each render port of a new processor will be linked automatically. If the linking cannot be done automatically the user will be informed by a warning in the debug console.
+Like in the [Camera Linking](#camera-linking) the first button controls the auto linking. If it is enabled each render port of a new processor will be linked automatically. If the linking cannot be done automatically the user will be informed by a warning in the debug console.
 
 The second button links all render size properties manually.
 
