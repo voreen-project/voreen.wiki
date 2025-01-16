@@ -9,12 +9,11 @@ Description:
 The following workflow loads a NIfTI file, processes certain properties, and outputs the data in various selectable formats.
 
 Processors:  
-_VolumeListSource_, _FlowMapCreator_, _VolumeListSpacing_, _VolumeListOffset_, _VolumeListRealWorldMapping_, _VolumeSave_
+_VolumeListSource_, _FlowMapCreator_, _VolumeListSpacing_, _VolumeListOffset_, _VolumeListRealWorldMapping_, _VolumeListSave_
 
 Arrangement:  
 
-**[Insert an image once you are able to build Voreen.]**
-
+![preprocessing_flow_data](https://github.com/user-attachments/assets/cb36eabe-563a-43a0-a3fa-e5484509bb01)
 
 Operations:  
 - _VolumeListSource_: Loads volume data, for instance, in the NIfTI format.
