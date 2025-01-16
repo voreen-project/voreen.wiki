@@ -142,7 +142,7 @@ A processor can have three different states: "ready", "not ready", and "not init
 | not ready        | yellow warning sign | The `isReady()` function returns `false`. The `process()` function will not be called during evaluation, and the processor will not work properly. By default, this state indicates not connected ports of the processor or missing input data and can be fixed by connecting the missing ports. |
 | not initialized  | red warning sign    | The `initialize()` function of the processor has not been called yet or has thrown an exception. After loading a network, each processor begins in this state. If the initialization fails, it remains in this state. It indicates an error (e.g., not compiled shaders) which makes proper functioning of the processor impossible. This state can normally not be fixed in the editor. |
 
-For more information on the specific processor functions mentioned in the table see [INSERT LINK TO PROGRAMMING TUTORIALS]
+For more information on the specific processor functions mentioned in the table see [Programming Tutorials](#programming-tutorial)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7350d7e8-7255-4814-9eae-63837d520044"  width="30%">
