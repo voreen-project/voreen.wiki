@@ -58,7 +58,7 @@ Qt5 and search for ```relativ-path/Qt/5.15.2/gcc-64/lib/cmake/Qt5```
 
 - Click configure again and now there should be no error messages anymore
 
-![cmake_error3](https://github.com/user-attachments/assets/90dea1bb-0250-4c93-bebe-f6261009a453)
+![cmake_error3](https://github.com/user-attachments/assets/400c7d32-9973-4560-8621-3fede283d0fd)
 
 - Scrolling through the list in this CMake window, there are several Modules. Some are already checked off, and some 
 not. Decide which ones are relevant and check them.
