@@ -70,5 +70,4 @@ ___
 
 Further tutorials:
 
-**Vortex Coreline Extration**
-(vortex-coreline-extration)
+[Vortex Coreline Extration](vortex-coreline-extration)
