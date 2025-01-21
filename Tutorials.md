@@ -70,4 +70,5 @@ ___
 
 Further tutorials:
 
-[Vortex Coreline Extration](vortex-coreline-extration)
+[Vortex Coreline Extraction](vortex-coreline-extration)
+[Vessel Graph Extraction][vessel-graph-extraction]
