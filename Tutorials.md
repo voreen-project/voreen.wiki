@@ -1,4 +1,4 @@
-This tutorials present various use cases for working with Voreen. The examples demonstrate how to utilize the software 
+These tutorials present various use cases for working with Voreen. The examples demonstrate how to utilize the software 
 effectively.
 
 ___
@@ -65,3 +65,10 @@ Additionally, predefined properties (_Input_; _2D Rendering_, _RandomWalker_, _S
     - Delete a foreground seed: _Ctrl + Right Click_ 
     - Add a background seed: _Shift + Left Click_
     - Delete a background seed: _Shift + Right Click_
+
+___
+
+Further tutorials:
+
+**Vortex Coreline Extration**
+(vortex-coreline-extration)
