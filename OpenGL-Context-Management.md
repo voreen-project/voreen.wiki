@@ -6,6 +6,7 @@ To encounter related difficulties and problems, we needed to design our own cont
 Since this leads to a quite deep integration in terms of code, not only Qt-based applications but also other, e. g. GLUT-based projects use our context management.
 The following subsections explain how it's done internally and what needs to be considered when writing new code.
 
+![Voreen-GL](https://github.com/user-attachments/assets/63e9904b-0f71-4d75-b904-ac9098b04c89)
 
 ## Technical Details
 The context management is done using the `GLContextManager` and `GLContextBase`.
