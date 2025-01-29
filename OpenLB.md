@@ -29,6 +29,6 @@ OpenLB is integrated in two different ways in Voreen. Both versions deliver diff
 ## Simulation Use Cases
 In the following there will be 3 Use cases presented, that use OpenLB in Voreen to create flow simulations.
 
-[UseCase A](OpenLB-UseCase-A)
-[UseCase B]
-[UseCase C]
+[UseCase A](OpenLB-UseCase-A)  
+[UseCase B](OpenLB-UseCase-B)  
+[UseCase C](OpenLB-UseCase-C)  
