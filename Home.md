@@ -1,11 +1,13 @@
 This is the official documentation of Voreen (Volume Rendering Engine).
 
 ## Usage
+
 [Getting started](getting-started)  
+[Linking Layers](linking-layers)  
 [Build instructions](build-instructions)  
 [Tutorials](tutorials)  
-[Linking Layers](linking-layers)  
-[Programming Tutorials](programming-tutorials)
+[Module Overview](module-overview)  
+[Programming Tutorials](programming-tutorials)  
 
 ## Coding
 [Voreen Coding Guidelines](coding-guidelines)  
