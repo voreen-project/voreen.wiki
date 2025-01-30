@@ -27,7 +27,7 @@ ___
 
 ## Further tutorials:
 
-[Random Walker Segmentation](random-walker-segmentation)
+[Random Walker Segmentation](random-walker-segmentation)  
 [Vortex Coreline Extraction](vortex-coreline-extraction)   
 [Vessel Graph Extraction](vessel-graph-extraction)  
 [OpenLB](openlb)
