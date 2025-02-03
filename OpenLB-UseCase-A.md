@@ -12,8 +12,7 @@
 * _GeometrySmoothNormals_: Smooths the geometry  artefacts, when enabled.
 * _GeometryInsideTest_: Switches the geometry to a volume such that the _VesselGraphCreator_ can be applied.
 * _VesselGraphCreator_: Creates a vessel graph as described in [Vessel Graph Extraction](vessel-graph-extraction)
-* _FlowParametrizationEnsemble_
-* _FlowIndicatorDetection_
-* _FlowParametrizationRun_
-* _FlowSimulationCluster_
-* _FlowSimulation_
+* _FlowIndicatorDetection_: Allows to configure the conditions needed for the simulation. For example, the vessel graph of the geometry gets analysed, such that Inlets & Outlets can be defined. 
+* _FlowParametrizationEnsemble_ & _FlowParametrizationRun_: Various amount of parameter settings for the simulations. 
+* _FlowSimulationCluster_ & _FlowSimulation_: Two processors to create the simulation depending on the OS and capacity [OpenLB integration in Voreen](openlb)
+* 
