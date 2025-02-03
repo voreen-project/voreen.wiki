@@ -14,7 +14,7 @@ A quick explanation of the network mode can be found in [Geometry Preprocessing]
 - _Inlet/Outlet_:  
    Is based on the processor _FlowIndicatorDetection_. It allows to configure basic boundary conditions for the simulation. Here, the ingoing and outgoing stream trough the vessel is set and adjusted.  
 - _Simulation Setup_:  
-   Is based on the processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_. They deliver a various amount of parameter settings for simulations. More details can be found in (https://doi.org/10.2312/vcbm.20201180).#
+   Is based on the processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_. They deliver a various amount of parameter settings for simulations. More details can be found in (https://doi.org/10.2312/vcbm.20201180).
 - _Run Simulation_ & _Results_:  
    Start the simulation, select a path for saving the results and search results to open them.
 
