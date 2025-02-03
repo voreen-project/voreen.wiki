@@ -14,8 +14,24 @@ A quick explanation of the network mode can be found in [Geometry Preprocessing]
 - _Inlet/Outlet_:  
    Is based on the processor _FlowIndicatorDetection_. It allows to configure basic boundary conditions for the simulation. Here, the ingoing and outgoing stream trough the vessel is set and adjusted.  
 - _Simulation Setup_:  
-   Is based on the processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_. They deliver a various amount of parameter settings for simulations. More details can be found in (https://doi.org/10.2312/vcbm.20201180).
+   Is based on the processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_. They deliver a various amount of parameter settings for simulations. More details can be found in (https://doi.org/10.2312/vcbm.20201180).#
+- _Run Simulation_ & _Results_:  
+   Start the simulation, select a path for saving the results and search results to open them.
 
+## Simulation results
+After setting the parameters, a simulation can be started and visualised. One example is
+![voreen_uca_2](https://github.com/user-attachments/assets/9760ad1c-d9ee-4763-a080-6570077da0f6)
+
+### Interaction with simulation results
+The splitted view below the dataset allows different types of analysis and interaction. 
+
+**Left side**:
+Chose between 3 different axial planes displaying various information. These are the geometry, velocity and boundary conditions. Each of these planes also shows voxel positions and data values when hovering over the visualization. Especially, in the velocity plane by pressing `ctrl` it is possible to draw a line which is analyse on the right side.  
+**Right side**:
+The line which can be drawn in the velocity plane gets displayed as a two dimensional graph. It shows the different velocities among the line and linarely interpolate between those points. 
+![voreen_uca_3](https://github.com/user-attachments/assets/0c8a15e0-4465-4135-9222-12575a66887c)
+
+___
 ## Geometry Preprocessing
 
 ![Bildschirmfoto vom 2025-01-30 14-29-20](https://github.com/user-attachments/assets/4441be88-8125-47bb-b35c-0cc6eb0c3f2b)
@@ -30,4 +46,3 @@ A quick explanation of the network mode can be found in [Geometry Preprocessing]
 * _FlowIndicatorDetection_: Allows to configure the conditions needed for the simulation. For example, the vessel graph of the geometry gets analysed, such that Inlets & Outlets can be defined. 
 * _FlowParametrizationEnsemble_ & _FlowParametrizationRun_: Various amount of parameter settings for simulations. 
 * _FlowSimulationCluster_ & _FlowSimulation_: Two processors to create the simulation depending on the OS and capacity [OpenLB integration in Voreen](openlb#openlb-integration-in-voreen)
-* 
