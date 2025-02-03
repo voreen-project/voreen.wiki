@@ -25,6 +25,6 @@ Once the workspace is loaded, switch to _application mode_, where you should see
 
 - Adjust the camera angle by clicking and hovering.
 
-### Extracting the samle vessel graph
+### Extracting the sample vessel graph
 If you extract the vessel graph in the sample workspace by first starting the preprocessing and the vessel graph extraction your result should look like
 ![extracted vessel graph](https://github.com/user-attachments/assets/4b1f5f11-a61d-47f2-9353-bf191639ed70)
