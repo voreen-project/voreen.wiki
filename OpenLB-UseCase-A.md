@@ -1,5 +1,5 @@
 ## UseCase A
-In this example, it will be presented how the blood flow trough a vessel can be simulated in Voreen witht he [OpenLB](openlb) integration. The data `aorta3d.stl` is taken from the OpenLB homepage.
+In this example, it will be presented how the blood flow trough a vessel can be simulated in Voreen with he [OpenLB](openlb) integration. The data `aorta3d.stl` is taken from the OpenLB homepage.
 
 Open the workspace:  
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
@@ -26,7 +26,7 @@ After setting the parameters, a simulation can be started and visualised. One ex
 The splitted view below the dataset allows different types of analysis and interaction. 
 
 **Left side**:
-Chose between 3 different axial planes displaying various information. These are the geometry, velocity and boundary conditions. Each of these planes also shows voxel positions and data values when hovering over the visualization. Especially, in the velocity plane by pressing `ctrl` it is possible to draw a line which is analyse on the right side.  
+Chose between 3 different presentations of the axial plane displaying various informations. These are the geometry, velocity and boundary conditions. Each of these planes also shows voxel positions and data values when hovering over the visualization. Especially, in the velocity plane by pressing `ctrl` it is possible to draw a line which is analyse on the right side.  
 **Right side**:
 The line which can be drawn in the velocity plane gets displayed as a two dimensional graph. It shows the different velocities among the line and linarely interpolate between those points. 
 ![voreen_uca_3](https://github.com/user-attachments/assets/0c8a15e0-4465-4135-9222-12575a66887c)
