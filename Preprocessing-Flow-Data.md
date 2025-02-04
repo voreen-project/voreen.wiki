@@ -14,3 +14,7 @@ Arrangement:
 - _VolumeListSpacing_ & _VolumeListOffset_: Provides options to adjust the volume data spacing (in mm) and the offset.
 - _VolumeListRealWorldMapping_: Enables various mappings, such as scale and offset adjustments.
 - _VolumeListSave_: Saves the processed volume data in one of the available data formats.
+
+___
+### Further processors for preprocessing flow data
+- _VolumeListAggregate_: Provides the option to aggregate/melt the different timesteps of volume data into one volume by different functions. One example ist the maximum aggregation, where for each voxel the maximum value of all timesteps for the same voxel is taken. 
