@@ -18,3 +18,5 @@ Arrangement:
 ___
 ### Further processors for preprocessing flow data
 - _VolumeListAggregate_: Provides the option to aggregate/melt the different timesteps of volume data into one volume by different functions. One example ist the maximum aggregation, where for each voxel the maximum value of all timesteps for the same voxel is taken. 
+
+> Note: _VolumeListAggregate_ will caluclate the aggregation voxelwise for all voxels of a volume. Meaning that if the examined geometry has  deformations over time and voxels will have a strong change in their position, this aggregation does not work anymore. Therefore, the assumption to use this processor suitable is that the underlined geometry does only change in a small manner.
