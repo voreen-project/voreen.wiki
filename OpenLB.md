@@ -29,5 +29,5 @@ In [Build Instructions](build-instructions) the process of building Voreen is al
 In the following there will be 3 Use cases presented, that use OpenLB in Voreen to create flow simulations.
 
 [UseCase A](OpenLB-UseCase-A) - presents how to create flow simulations if you have a geometry in an `.stl` format.   
-[UseCase B](OpenLB-UseCase-B) - presents how to create flow simulations if you have a measurement. 
+[UseCase B](OpenLB-UseCase-B) - presents how to create flow simulations if you have a measured flow data.  
 [UseCase C](OpenLB-UseCase-C)  
