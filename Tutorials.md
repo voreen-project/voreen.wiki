@@ -5,6 +5,8 @@ effectively.
 
 [Random Walker Segmentation](random-walker-segmentation)  
 [Isosurface Extraction](isosurface-extraction)  
+[Visualization of Streamlines](visualization-of-streamlines)  
+[Visualization of Streamlines Continued](visualization-of-streamlines-continued)  
 [Preprocessing Flow Data](preprocessing-flow-data)  
 [Vortex Coreline Extraction](vortex-coreline-extraction)   
 [Vessel Graph Extraction](vessel-graph-extraction)  
