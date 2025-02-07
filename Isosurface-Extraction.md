@@ -5,7 +5,7 @@ To access the `volumepreprocessing-isosurfaceextraction.vws` workspace in Voreen
 1. Go to **File** → **Open Workspaces**  
 2. Navigate to **Workspaces**  
 3. Select `volumepreprocessing-isosurfaceextraction.vws`  
-4. Click **Open**  
+4. Click **Open**  and switch to **_Application Mode_**
 
 ![Isosurface Extraction](https://github.com/user-attachments/assets/21bfc207-2152-40e4-aa3a-fc8387727489)  
 
