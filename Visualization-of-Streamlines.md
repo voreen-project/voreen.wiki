@@ -19,7 +19,6 @@ To access the `feature-streamline.vws` workspace in Voreen, follow these steps:
 - **_Streamline Selection_**:  
   Here, the region of interest (ROI) is defined. In this space, the seed points are seeded.
 - **_Streamline Predicates_**:  
-  
 - **_Streamline Bundling_**:  
   Configures how the streamlines are bundled in the visualization in the canvas space.
 - **_Streamline Rendering_**:  
@@ -33,4 +32,4 @@ As mentioned, the region of interest (ROI) can be adjusted in the _Properties_ o
 ---
 
 ## **Advanced Streamline visualization**  
-In this page the predefined streamline workspace was presented. But how can such a visualization can be extended even more? For this purpose visit the [Visualization on Streamline continued], where an it is describes how the network of this workspace can be extended. 
+In this page the predefined streamline workspace was presented. But how can such a visualization can be extended even more? For this purpose visit the [Visualization on Streamline Continued](visualization-of-streamlines-continued), where an it is describes how the network of this workspace can be extended. 
