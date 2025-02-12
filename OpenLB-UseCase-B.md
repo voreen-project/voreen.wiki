@@ -1,8 +1,10 @@
+# PAGE IN PROGRESS
+
 In [UseCase A](openlb-usecase-a) it was presented how to create a simulation based on a geometry in a `.stl` file. This time, it will be explained how the same works with measured data. Therefore, in this case segmentation and extraction of the isosurface will also appear.
 
 
 ## Preprocessing  
-The starting point of this use case is measured data, such as intensity values from an MRI scan. Based on this data, the [Random Walker Segmentation](random-walker-segmentation) can be used to generate a segmented volume. Then, the [Isosurface Extraction](isosurface-extraction) processor extracts the geometry of the relevant data, which is used for further analysis in the simulation.
+The starting point of this use case is measured data, such as intensity values from a MRI scan. Based on this data, the [Random Walker Segmentation](random-walker-segmentation) can be used to generate a segmented volume. Then, the [Isosurface Extraction](isosurface-extraction) processor extracts the geometry of the relevant data, which is used for further analysis in the simulation.
 
 ### Creating the Segmentation
 Open the workspace:  
@@ -29,7 +31,15 @@ Going into the application mode will show the following
 Works exactly as explained in [Isosurface Extraction](isosurface-extraction).
 
 ## Running the simulation
-> Todo: Workspace seems to be not working
+Open the workspace:
+> The workspace ist currently not available in Voreen and will be added as soon as possible.
+
+Going into the application mode will show the following
+> Add a picture of the workspace
+
+### Operations in the _Properties_ Space
+> Same processors as in UC A [OpenLB UseCase A](openlb-usecase-a)
+
 ___ 
 ## Assumption
 Since the processor _VolumeListAggregate_ is used, one important assumption for this case is the fact that the position of the examined volume does not change over time to strong. A further explanation can be found in [Preprocessing Flow Data](preprocessing-flow-data).
