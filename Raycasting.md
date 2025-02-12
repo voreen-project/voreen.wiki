@@ -15,13 +15,13 @@ To access the `rendering-raycasting.vws` workspace in Voreen, follow these steps
 - **_Color Mapping (Transfer Function)_**:  
   Adjust the transfer function for the visualization.   
 - **_Camera_**:  
-  .  
+  Configure the camera setting and various further options.  
 - **_Axis-Aligned Clipping_**:  
-  .  
+  After enabling, a cube around the object is created. For this cube clipping in x,y and z component is possible.  
 - **_Ray-Casting Options_**:  
-  .  
+  Configure the ray casting calculation. For example, choosing different shading styles or rendering qualities is possible.  
 - **_Background_**:  
-  .   
+  Adjust the background of the visualization.   
 - **_Save Image_**:  
   Save the visualization as a `.png` file. 
 
