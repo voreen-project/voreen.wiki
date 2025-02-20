@@ -36,16 +36,18 @@ Open the workspace:
 > The workspace ist currently not available in Voreen and will be added as soon as possible.
 
 Going into the application mode will show the following
-> Add a picture of the workspace without a simulation
+
+![voreen_ucb_2](https://github.com/user-attachments/assets/0046529f-828c-413e-a25a-34491fd869c0)
 
 ### Operations in the _Properties_ Space
-> Same processors as in UC A [OpenLB UseCase A](OpenLB-UseCase-A)
+The processors are the same as in [UseCase A](OpenLB-UseCase-A#operations-in-the-_properties_-space)
 
 ## Simulation results
 After setting the parameters, a simulation can be started and visualised. One example is
 
+
 ### Interaction with simulation results
-[UseCase A](OpenLB-UseCase-A#interaction-with-simulation-results)
+The possible interaction with the simulation results are the same as in [UseCase A](OpenLB-UseCase-A#interaction-with-simulation-results)
 
 ![voreen_ucb_result](https://github.com/user-attachments/assets/f52aeb8c-83f7-4d86-babd-ae59a7cbc661)
 
