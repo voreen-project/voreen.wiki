@@ -11,7 +11,8 @@ Open the workspace:
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
 
 Going into the application mode will show the following
-![voreen_ucb_1](https://github.com/user-attachments/assets/5012f617-6caa-4c2d-9f28-0bd12b8fea89)
+
+![voreen_ucb_1](https://github.com/user-attachments/assets/b3994bc6-7cfd-474e-b0d2-ddddd777a671)
 
 
 ### Operations in the _Properties_ Space
@@ -38,7 +39,7 @@ Going into the application mode will show the following
 > Add a picture of the workspace
 
 ### Operations in the _Properties_ Space
-> Same processors as in UC A [OpenLB UseCase A](openlb-usecase-a)
+> Same processors as in UC A [OpenLB UseCase A](OpenLB-UseCase-A)
 
 ___ 
 ## Assumption
