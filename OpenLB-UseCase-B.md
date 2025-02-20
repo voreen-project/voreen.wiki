@@ -40,7 +40,7 @@ Going into the application mode will show the following
 ![voreen_ucb_2](https://github.com/user-attachments/assets/0046529f-828c-413e-a25a-34491fd869c0)
 
 ### Operations in the _Properties_ Space
-The processors are the same as in [UseCase A](OpenLB-UseCase-A#operations-in-the-_properties_-space)
+The processors are the same as in [UseCase A](OpenLB-UseCase-A#operations-in-the-properties-space)
 
 ## Simulation results
 After setting the parameters, a simulation can be started and visualised. One example is
