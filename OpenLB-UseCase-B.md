@@ -45,11 +45,13 @@ The processors are the same as in [UseCase A](OpenLB-UseCase-A#operations-in-the
 ## Simulation results
 After setting the parameters, a simulation can be started and visualised. One example is
 
+![voreen_ucb_3](https://github.com/user-attachments/assets/f6a52cd9-b817-4997-970e-7516d3024cb8)
 
 ### Interaction with simulation results
 The possible interaction with the simulation results are the same as in [UseCase A](OpenLB-UseCase-A#interaction-with-simulation-results)
 
-![voreen_ucb_result](https://github.com/user-attachments/assets/f52aeb8c-83f7-4d86-babd-ae59a7cbc661)
+![voreen_ucb_4](https://github.com/user-attachments/assets/ec5cb31b-a782-4ec4-8aef-033b9e8e462c)
+
 
 ___ 
 ## Assumption
