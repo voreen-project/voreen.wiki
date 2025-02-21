@@ -19,7 +19,7 @@ To open the `feature-streamline.vws` workspace in Voreen, follow these steps:
 - **_Streamline Selection_**:  
   Specifies the region of interest (ROI) where seed points are placed.  
 - **_Streamline Predicates_**:  
-> Needs to be addeted 
+  Is an optional processor, that loads a further data set (e.g. a mask/boudary/segmentation). Based on this, a new condition for the streamlines is introduced saying that a streamline has to hit this mask ones.
 - **_Streamline Bundling_**:  
   Configures how streamlines are grouped within the visualization.  
 - **_Streamline Rendering_**:  
