@@ -1,7 +1,7 @@
 # PAGE IN PROGRESS
 
 ## UseCase A
-In this example, it will be presented how the blood flow trough a vessel can be simulated in Voreen with he [OpenLB](openlb) integration. The only thing that is needed for this workspace is a `.stl` file presenting a geometry. The data for this example, `aorta3d.stl`, is taken from the OpenLB homepage.
+In this example, it will be presented how the blood flow trough a vessel can be simulated in Voreen with the [OpenLB](openlb) integration. The only thing that is needed for this workspace is a `.stl` file presenting a geometry. The data for this example, `aorta3d.stl`, is taken from the OpenLB homepage.
 
 Open the workspace:  
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
