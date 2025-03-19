@@ -56,6 +56,32 @@ The GDCM module, HDF5 module, as well as the ITK module depend on external libra
 
 **WSL via Terminal**
 - Open terminal and type `wsl --install`
+- After the installation, you have to restart your computer. Then opening ubuntu and setting a name and password should deliver
+![Ubuntu picture](https://github.com/user-attachments/assets/bcd620be-4822-4478-bb71-0ef636971881)
+
+**Ubuntu Terminal**
+- Setup the Ubuntu environment 
+> sudo apt-get update, sudo apt-get upgrade, sudo apt install gcc g++ make libvtk9-dev
+
+**Ubuntu Terminal setup openLB - simulationen anderswo**
+As described on the user guide of openlb https://www.openlb.net/user-guide/ in Version 1.7 chapter 9.1.3 https://www.openlb.net/wp-content/uploads/2024/06/olb_ug-1.7r0.pdf
+> sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev
+
+**Ubuntu & OpenLB - flowsimulation module**
+To activate the flowsimulation module on windows the following steps have to be done
+- open the module path in your voreen repositors `relative-path\voreen\voreen\modules\flowsimulation\ext` and copy the folder `openlb` to the ubuntu system that has been created with wsl `ubuntu\home\user-name`. 
+![ubuntu openlb](https://github.com/user-attachments/assets/d292a465-7e42-4fa9-9eec-d5caa7e2d08e)
+- **Note**: There are different configurations possible which are adjusted via the `config.mk` file in the openlb folder. Here, one suggestion for setting this file will be presented.
+- Open the openlb folder in the ubuntu path and copy paste the entries from `_config.mk` to `config.mk` so that both files contain the same information. 
+- Copy and past the following into the end of the `config.mk` file
+>  # optional include paths
+> CXXFLAGS += -I/usr/include/vtk-9.1
+
+> # optional linker flags
+> LDFLAGS         := -lvtkCommonCore-9.1 -lvtkIOXML-9.1 -lvtkCommonDataModel-9.1
+
+
+
 
 ## CMake-Gui
 **Open CMake Gui** and then:
