@@ -54,8 +54,8 @@ The GDCM module, HDF5 module, as well as the ITK module depend on external libra
 
 ![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
 
-**WSL**
-
+**WSL via Terminal**
+- Open terminal and type `wsl --install`
 
 ## CMake-Gui
 **Open CMake Gui** and then:
