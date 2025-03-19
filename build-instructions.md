@@ -2,6 +2,7 @@
 To be able to build Voreen on your own, there are some software you need to install first. These are
 - CMake & CMake-Gui
 - Qt5
+- `Only for Windows`: Microsoft Visual Studio -> we suggest version 2022
 
 ## Qt
 Note: At this moment, Voreen can not be build with Qt6, therefore it has to be ensured to install Qt5.
@@ -15,7 +16,7 @@ Note: At this moment, Voreen can not be build with Qt6, therefore it has to be e
 
 - It is important to not choose Qt6, but Qt5. The installer does not show these versions directly. Therefore, you have 
 to **enable the archive** first and click on filter. Now older Qt versions will appear and version 5.15.2 can be chosen.
-- The rest of the Qt-installation can be done without any special explanations.
+- The rest of the Qt-installation can be done with the default settings.
 
 ## Linux
 
@@ -37,6 +38,24 @@ and have fun :D.
 
 ## Windows
 **[TO BO DONE]**
+
+**Open Terminal** and then: 
+- Clone the Voreen-repository at a self-chosen path with git clone https://github.com/voreen-project/voreen.git
+
+**Prebuilt libraries for Voreen 5**
+The GDCM module, HDF5 module, as well as the ITK module depend on external libraries. When building Voreen from source, you will need the corresponding libraries to build those modules.
+- Go to https://www.uni-muenster.de/Voreen/download/pre_built_libraries.html and download the pre-built libraries
+- Unzip the files.
+- In `relative-path\voreen\voreen\modules` there are the folders `gdcm`, `hdf5`, `itk`, `vtk` and `python`. All of these folders contain a subfolder `ext`. Take the unziped foldes of each pre-build library and put in the corresponding `ext` folder.
+
+**Visual Studio**
+- Download the visual studio installer from https://visualstudio.microsoft.com/downloads/
+- Install Visual Studio Community 2022. Make sure to chose the `destopdevelopment with c++` and for the optional components no changes are needed. 
+
+![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
+
+**WSL**
+
 
 ## CMake-Gui
 **Open CMake Gui** and then:
