@@ -15,7 +15,9 @@ OpenLB is integrated in two different ways in Voreen. Both versions deliver diff
 * **Description:** OpenLB is independent of Voreen and can be applied via a processor that runs a simulation either locally on your computer or also on clusters for computation.
 * **Processor:** _FlowSimulationCluster_
 * **Accessible:** Linux, Windows
-* **Build Process:** In [Build Instructions](build-instructions) after starting the build of Voreen with typing `ņinja` you can also type `ninja OpenLB` and start a further building process.
+* **Build Process:** 
+    * For Linux: In [Build Instructions](build-instructions) after starting the build of Voreen with typing `ņinja` you can also type `ninja OpenLB` and start a further building process.
+    * For Windows: Follow the steps that are attached to the end of this page [OpenLB for Windows](#openlb-for-windows).
 * **Note:** The advantage of this version is the fact that more demanding simulations can be calculated on clusters.
 
 ## Building the OpenLB module with Voreen
@@ -31,3 +33,38 @@ In the following there will be 3 Use cases presented, that use OpenLB in Voreen 
 [UseCase A](OpenLB-UseCase-A) - presents how to create flow simulations if you have a geometry in an `.stl` format.   
 [UseCase B](OpenLB-UseCase-B) - presents how to create flow simulations if you have a measured flow data.  
 [UseCase C](OpenLB-UseCase-C)  
+
+
+***
+
+## OpenLB for Windows
+In [Build Instructions](build-instructions) an Ubuntu distribution with WSL should have been created. Now go for the following steps to include OpenLB in Voreen, and thus activate the module _flowsimulation_.
+
+**In the explorer**
+- Open the module path in your voreen repositors `relative-path\voreen\voreen\modules\flowsimulation\ext` and copy the folder `openlb` to the Ubuntu system that has been created with WSL `ubuntu\home\user-name`. 
+![ubuntu openlb](https://github.com/user-attachments/assets/d292a465-7e42-4fa9-9eec-d5caa7e2d08e)
+- **Note**: The folder `openlb` contains a `config.mk` file, which has to be adjusted. Here, we suggest a specific setting oriented on Ubuntu 24.04 considering vtk9.
+- Open the openlb folder in the ubuntu path and copy paste the entries from `_config.mk` to `config.mk` so that both files contain the same information. 
+- Then, copy and past the following into the end of the `config.mk` file
+```
+# optional include paths
+CXXFLAGS += -I/usr/include/vtk-9.1
+
+# optional linker flags
+LDFLAGS         := -lvtkCommonCore-9.1 -lvtkIOXML-9.1 -lvtkCommonDataModel-9.1
+```
+
+**In the Ubuntu terminal**
+- Install some packages for better usage of OpenLB
+```
+sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev
+```
+- Afterwards navigate to `openlb/voreen` and type in `make`. **Note** that there are probably problems depending on the permission level of root and the user. To solve them, transfer the folder rights to your user by
+``` 
+sudo chown -R user_name:user_name ~/openlb
+```
+
+**Build Voreen again**:
+After all of the beforementioned steps, build Voreen again with CMake and Visual Studio as described [Build Instructions](build-instructions#windows)
+
+
