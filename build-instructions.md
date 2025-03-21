@@ -2,7 +2,7 @@
 To be able to build Voreen on your own, there are some software you need to install first. These are
 - CMake & CMake-Gui
 - Qt5
-- For Windows: Microsoft Visual Studio & WSL (in our example VS2022 and Ubuntu 24.02)
+- For Windows: Microsoft Visual Studio (in our example VS2022)
 
 ## Qt
 Note: At this moment, Voreen can not be build with Qt6, therefore it has to be ensured to install Qt5.
@@ -55,20 +55,6 @@ Some modules in Voreen depend on external libraries. When building Voreen the co
 - Install Visual Studio Community 2022. Make sure to chose the `destopdevelopment with c++` and for the optional components no changes are needed. 
 ![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
 
-**WSL installation**
-- Open terminal and type `wsl --install`
-- After the installation, you have to restart your computer. Then starting Ubuntu and setting a username and password delivers
-![Ubuntu picture](https://github.com/user-attachments/assets/bcd620be-4822-4478-bb71-0ef636971881)
-
-**In the Ubuntu Terminal**
-- Setup the Ubuntu environment with 
-```
-sudo apt-get update, sudo apt-get upgrade, sudo apt install gcc g++ make
-```
-- Furthermore we need a version of vtk. In our example for Ubuntu 24.04 we take vtk9
-```
-sudo apt install libvtk9-dev
-```
 
 **CMake**
 - Follow the steps from [CMake-Gui](#cmake-gui) and then come back here. 
