@@ -38,7 +38,26 @@ In the following there will be 3 Use cases presented, that use OpenLB in Voreen 
 ***
 
 ## OpenLB for Windows
-In [Build Instructions](build-instructions) an Ubuntu distribution with WSL should have been created. Now go for the following steps to include OpenLB in Voreen, and thus activate the module _flowsimulation_.
+To include OpenLB in Voreen the module _FLOWSIMULATION_ is necessary. Furthermore, a Ubuntu distribution with WSL has to be created. Follow the steps to do to. They will show an example for Ubuntu 24.04.
+
+**WSL installation**
+- Open Windows terminal and type `wsl --install`
+- After the installation, you have to restart your computer. Then starting Ubuntu and setting a username and password delivers
+![Ubuntu picture](https://github.com/user-attachments/assets/bcd620be-4822-4478-bb71-0ef636971881)
+
+**In the Ubuntu Terminal**
+- Setup the Ubuntu environment with 
+```
+sudo apt-get update, sudo apt-get upgrade, sudo apt install gcc g++ make
+```
+- Install some packages for better usage of OpenLB
+```
+sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev
+```
+- Furthermore we need a version of vtk. In our example for Ubuntu 24.04 we take vtk9
+```
+sudo apt install libvtk9-dev
+```
 
 **In the explorer**
 - Open the module path in your voreen repositors `relative-path\voreen\voreen\modules\flowsimulation\ext` and copy the folder `openlb` to the Ubuntu system that has been created with WSL `ubuntu\home\user-name`. 
@@ -55,16 +74,12 @@ LDFLAGS         := -lvtkCommonCore-9.1 -lvtkIOXML-9.1 -lvtkCommonDataModel-9.1
 ```
 
 **In the Ubuntu terminal**
-- Install some packages for better usage of OpenLB
-```
-sudo apt-get install openmpi-bin openmpi-doc libopenmpi-dev
-```
-- Afterwards navigate to `openlb/voreen` and type in `make`. **Note** that there are probably problems depending on the permission level of root and the user. To solve them, transfer the folder rights to your user by
+- Navigate to `openlb/voreen` and type in `make`. **Note** that there are probably problems depending on the permission level of root and the user. To solve them, transfer the folder rights to your user by
 ``` 
 sudo chown -R user_name:user_name ~/openlb
 ```
 
 **Build Voreen again**:
-After all of the beforementioned steps, build Voreen again with CMake and Visual Studio as described [Build Instructions](build-instructions#windows)
+After all of the beforementioned steps, build Voreen again with CMake and Visual Studio as described [Build Instructions](build-instructions#windows). Make sure to select the module _FLOWSIMULATION_. Other interesting modules in this context are _VESSELNETWORKANALYSIS_, _VTK_, _FLOWANALYSIS_ and _ENSEMBLEANALYIS_.
 
 
