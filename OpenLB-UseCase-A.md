@@ -1,36 +1,36 @@
 # PAGE IN PROGRESS
 
 ## UseCase A
-In this example, it will be presented how the blood flow trough a vessel can be simulated in Voreen with the [OpenLB](openlb) integration. The only thing that is needed for this workspace is a `.stl` file presenting a geometry. The data for this example, `aorta3d.stl`, is taken from the OpenLB homepage.
+In this example, we demonstrate how to simulate blood flow through a vessel using Voreen with the [OpenLB](openlb) integration. To get started, all you need is a `.stl` file representing the geometry. For this example, we use the `aorta3d.stl` file from the OpenLB website.
 
-Open the workspace:  
+To begin, open the workspace:  
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
 
-Going into the application mode will show the following
+Once you're in the application mode, you'll see the following:
 ![voreen_uc_a](https://github.com/user-attachments/assets/e16322b6-8dcc-4004-a62a-d4840e62fd13)
-A quick explanation of the network mode can be found in [Geometry Preprocessing](openlb-usecase-a#geometry-preprocessing).
+For a brief introduction to the network mode, refer to [Geometry Preprocessing](openlb-usecase-a#geometry-preprocessing).
 
 ### Operations in the _Properties_ space:
 - _Input Geometry_:  
-   Loads a geometry in `.stl` file format.
+   Load a geometry in `.stl` file format.
 - _Inlet/Outlet_:  
-   Is based on the processor _FlowIndicatorDetection_. It allows to configure basic boundary conditions for the simulation. Here, the ingoing and outgoing stream trough the vessel is set and adjusted.  
+   Based on the _FlowIndicatorDetection_ processor, this allows you to configure basic boundary conditions for the simulation. You can set and adjust the incoming and outgoing flow through the vessel.  
 - _Simulation Setup_:  
-   Is based on the processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_. They deliver a various amount of parameter settings for simulations. More details can be found in (https://doi.org/10.2312/vcbm.20201180).
+  The processors _FlowParametrizationEnsemble_ & _FlowParametrizationRun_ allow provide various parameter settings for simulations. For more information, see (https://doi.org/10.2312/vcbm.20201180).  
 - _Run Simulation_ & _Results_:  
-   Start the simulation, select a path for saving the results and search results to open them.
+   Start the simulation, choose a location to save the results, and select the results to open them.
 
 ## Simulation results
-After setting the parameters, a simulation can be started and visualised. One example is
+After setting the parameters, you can start the simulation and visualize the results. Here's an example:
 ![voreen_uca_2](https://github.com/user-attachments/assets/9760ad1c-d9ee-4763-a080-6570077da0f6)
 
 ### Interaction with simulation results
-The splitted view below the dataset allows different types of analysis and interaction. 
+The split view below the dataset enables some analysis and interaction. 
 
-**Left side**:
-Chose between 3 different presentations of the axial plane displaying various informations. These are the geometry, velocity and boundary conditions. Each of these planes also shows voxel positions and data values when hovering over the visualization. Especially, in the velocity plane by pressing `ctrl` it is possible to draw a line which is analyse on the right side.  
+**Left side**: 
+Choose from three different presentations of the axial plane, each displaying different information: geometry, velocity, and boundary conditions. When hovering over the visualization, each plane shows voxel positions and data values. In the velocity plane, press `ctrl` to draw a line, which can be analyzed on the right side.  
 **Right side**:
-The line which can be drawn in the velocity plane gets displayed as a two dimensional graph. It shows the different velocities among the line and linarely interpolate between those points. 
+The line drawn in the velocity plane is displayed as a 2D graph, showing the velocities along the line and linearly interpolating between points.
 ![voreen_uca_3](https://github.com/user-attachments/assets/0c8a15e0-4465-4135-9222-12575a66887c)
 
 ___
@@ -39,12 +39,12 @@ ___
 ![Bildschirmfoto vom 2025-01-30 14-29-20](https://github.com/user-attachments/assets/4441be88-8125-47bb-b35c-0cc6eb0c3f2b)
 
 ### Processor Operations
-* _GeometrySource_: Loads a geometry in a `.stl` file format.
-* _GeometryTransformation_: Applies a transformationmatrix on the loaded geometry, when enabled.
-* _GeometryClose_: Closes holes in the geometry up to a certain thickness, when enabled.
-* _GeometrySmoothNormals_: Smooths the geometry  artefacts, when enabled.
-* _GeometryInsideTest_: Switches the geometry to a volume such that the _VesselGraphCreator_ can be applied.
-* _VesselGraphCreator_: Creates a vessel graph as described in [Vessel Graph Extraction](vessel-graph-extraction)
-* _FlowIndicatorDetection_: Allows to configure the conditions needed for the simulation. For example, the vessel graph of the geometry gets analysed, such that Inlets & Outlets can be defined. 
-* _FlowParametrizationEnsemble_ & _FlowParametrizationRun_: Various amount of parameter settings for simulations. 
-* _FlowSimulationCluster_ & _FlowSimulation_: Two processors to create the simulation depending on the OS and capacity [OpenLB integration in Voreen](openlb#openlb-integration-in-voreen)
+* _GeometrySource_: Load a geometry in a `.stl` file format.
+* _GeometryTransformation_: Apply a transformation matrix to the loaded geometry when enabled.
+* _GeometryClose_: Close holes in the geometry up to a certain thickness when enabled.
+* _GeometrySmoothNormals_: Smooth geometry artifacts when enabled.
+* _GeometryInsideTest_: Convert the geometry to a volume so that the __VesselGraphCreator__ can be applied.
+* _VesselGraphCreator_: Create a vessel graph as described in [Vessel Graph Extraction](vessel-graph-extraction)
+* _FlowIndicatorDetection_: Configure conditions needed for the simulation, such as analyzing the vessel graph to define inlets and outlets. 
+* _FlowParametrizationEnsemble_ & _FlowParametrizationRun_: Provide various parameter settings for simulations.
+* _FlowSimulationCluster_ & _FlowSimulation_: Processors for creating simulations.
