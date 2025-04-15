@@ -1,33 +1,43 @@
-# Page in progress
-In [UseCase A](openlb-usecase-a) and [UseCase B](openlb-usecase-b), we demonstrated how to create a simulations either on geometries or measurements. This time, we will explain how to analyse these simulations. 
+In [UseCase A](openlb-usecase-a) and [UseCase B](openlb-usecase-b), we demonstrated how to create simulations based on either geometric models or measurement data. This time, we focus on how to analyze these simulation results.
 
-To begin, open the workspace:  
+To get started, open the designated workspace:  
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
 
-Once you're in the application mode, you'll see the following:
-> Insert picture of UC-C
+Once you're in the application mode, the interface will appear as follows:
+![uc-c_1](https://github.com/user-attachments/assets/1a7b51cf-2173-40ee-b062-4d5457dea2c6)
 
-### Operations in the _Properties_ space:
+
+### Operations in the _Properties_ panel:
 - _Input Ensemble Data_:  
-   Load the ensemble created [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b)
+   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b).
 - _Input Segmentation_:  
-   Load the segmentation of [UseCase B](openlb-usecase-b) when available.  
+   Optionally, load the segmentation results from  [UseCase B](openlb-usecase-b), if available.  
 - _Similartiy Matrix_ & _Similarity Plot_:  
-  Configure a multi field similarity measure and dimensional reduction like described in (https://doi.org/10.2312/vcbm.20201180).  
+  Configure a multi-field similarity metric and apply dimensionality reduction as described in the publication: (https://doi.org/10.2312/vcbm.20201180).  
 - _Ensemble Variance_:  
-  Configure a transfer function.
+  Adjust the transfer function to explore variance across the ensemble.
 
-## Similarity results
-Adjusting the Properties can deliver different outputs. Here is an example:
-> Insert picture
+## Similarity Results
+Tuning the settings in the _Properties_ panel can produce varying results. Here is an example visualization:
+![uc-c2](https://github.com/user-attachments/assets/9b9a389a-34d0-4b4e-ac92-c7a5fda4aa94)
 
-### Interaction with analysis results
-The split view created four different windows to interact with. 
 
-**Left side**: 
-> Insert something
-**Right side**:
-> Insert something
-> Insert Picture
 
-## Interpretation of the results.
+### Interaction with Analysis Results
+The interface presents a split view with four panels, enabling interactive exploration of the data:
+
+- Top Left:  
+  Select two simulation instances for direct comparison. This happens by left-clicking for example the measurement and right-clicking one ensemble member.  
+- Top Right:  
+  Examine the variance between the selected instances. This can either be shown as voxel-wise variance or as a connected component analysis of regions exhibiting the highest variance.  
+- Bottom Left:    
+  Investigate differences in vector magnitude between the selected instances. A blue plane allows interactive slicing of the volume, which corresponds to the view shown in the bottom-right panel.  
+- Bottom Right:  
+  Display the values along the selected cutting plane. Hovering over this view allows for precise exploration of local differences, with the corresponding location indicated in the bottom-left panel.    
+
+## Ensemble Comparison and Analysis Tasks
+Use Case C enables detailed insights into the simulation ensemble and its alignment with measurement data. Key analysis tasks include for instance:
+- Parameter Sensitivity Analysis:  
+  Explore how different parameter configurations affect the simulation output. Determine which parameters yield results most consistent with the measurement data.    
+- Region of Interest Detection:
+  Use variance and magnitude visualizations to identify spatial regions with significant deviations. For instance, if a region exhibits both high magnitude differences and large spatial extent, this may indicate that the simulation is not accurately modeling the measured phenomenon.
