@@ -28,9 +28,9 @@ Both processors support the creation of simulation ensembles. The key difference
 ### Simulation Use Cases
 Three use cases demonstrate how OpenLB can be used in Voreen:
 
-[UseCase A](OpenLB-UseCase-A) - Simulating flow based on geometries in `.stl` format. 
-[UseCase B](OpenLB-UseCase-B) - Simulating flow based on measured flow data. 
-[UseCase C](OpenLB-UseCase-C) - Analysis of simulations and measurements. 
+[UseCase A](OpenLB-UseCase-A) - Simulating flow based on geometries in `.stl` format.   
+[UseCase B](OpenLB-UseCase-B) - Simulating flow based on measured flow data.   
+[UseCase C](OpenLB-UseCase-C) - Analysis of simulations and measurements.   
 
 
 ***
