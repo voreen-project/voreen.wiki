@@ -1,44 +1,44 @@
 ## OpenLB 
-[OpenLB](https://www.openlb.net/) is an open-source C++ library for the **lattice Boltzmann method (LBM)** simulations. It is designed for **computational fluid dynamics (CFD)** applications and supports **high-performance computing (HPC)**. OpenLB is widely used in academia and industry for simulating complex fluid flow problems, including turbulence, multiphase flows, and heat transfer.
+[OpenLB](https://www.openlb.net/) is an open-source C++ library for performing **lattice Boltzmann method (LBM)** simulations. It is designed for **computational fluid dynamics (CFD)** applications and supports **high-performance computing (HPC)**. OpenLB is widely used in academia and industry for simulating complex fluid flow problems, including turbulence, multiphase flows, and heat transfer.
 
-In Voreen, OpenLB can be applied to create flow simulations.
-
-## OpenLB integration in Voreen
-OpenLB is integrated in two different ways in Voreen. Both versions deliver different accessibility (operating system) and usage.
-
-### OpenLB wrapped into Voreen
-* **Description:** OpenLB is completely integrated in Voreen and can be applied via a processor that runs a simulation locally on your computer
-* **Processor:** _FlowSimulation_
-* **Accessible:** Linux
-
-### OpenLB decoupled of Voreen 
-* **Description:** OpenLB is independent of Voreen and can be applied via a processor that runs a simulation either locally on your computer or also on clusters for computation.
-* **Processor:** _FlowSimulationCluster_
-* **Accessible:** Linux, Windows
-* **Build Process:** 
-    * For Linux: In [Build Instructions](build-instructions) after starting the build of Voreen with typing `ņinja` you can also type `ninja OpenLB` and start a further building process.
-    * For Windows: Follow the steps that are attached to the end of this page [OpenLB for Windows](#openlb-for-windows).
-* **Note:** The advantage of this version is the fact that more demanding simulations can be calculated on clusters.
+Within Voreen, OpenLB enables the generation of flow simulations directly integrated into the visualization pipeline.
 
 ## Building the OpenLB module with Voreen
-In [Build Instructions](build-instructions) the process of building Voreen is already described. To ensure that Voreen also contains the module for OpenLB therefore the possiblity to create flow simulations it is important to select the modules _VRN_MODULE_FLOWANALYSIS_ and _VRN_MODULE_FLOWSIMULATION_. The steps to do so are:
-* Open the CMake Gui (either with the cache of the last voreen configuration or completely new.
+The general procedure for building Voreen is outlined in the [Build Instructions](build-instructions) To enable OpenLB functionality, specifically for simulating fluid flows, you must include the following Voreen modules:
+- _VRN_MODULE_FLOWANALYSIS_
+- _VRN_MODULE_FLOWSIMULATION_
+
+### Steps:
+* Open the CMake GUI (either using the existing cache or starting from scratch).
 * Select the modules _VRN_MODULE_FLOWANALYSIS_ and _VRN_MODULE_FLOWSIMULATION_.
 ![voreen modules](https://github.com/user-attachments/assets/88c205d5-e83a-499f-b349-b3ac27adc13e)
 * Press `Configure`, `Generate` and build Voreen again.
+* **For Linux**:   
+  In [Build Instructions](build-instructions) after starting the build of Voreen with typing `ņinja` you can also type `ninja OpenLB` and start a further building process.  
+* **For Windows**:   
+  Due to Windows-specific limitations, you will need to use WSL (Windows Subsystem for Linux). See the section [OpenLB for Windows](#openlb-for-windows).  
 
-## Simulation Use Cases
-In the following there will be 3 Use cases presented, that use OpenLB in Voreen to create flow simulations.
+## Usage of OpenLB in Voreen
+To leverage OpenLB in Voreen, two processors are available:
+- _FlowSimulation_
+- _FlowSimulationCluster_
 
-[UseCase A](OpenLB-UseCase-A) - presents how to create flow simulations if you have a geometry in an `.stl` format.   
-[UseCase B](OpenLB-UseCase-B) - presents how to create flow simulations if you have a measured flow data.  
-[UseCase C](OpenLB-UseCase-C)  
+Both processors support the creation of simulation ensembles. The key difference is that _FlowSimulationCluster_ allows for execution across computing clusters, facilitating **HPC** environments.
+
+### Simulation Use Cases
+Three use cases demonstrate how OpenLB can be used in Voreen:
+
+[UseCase A](OpenLB-UseCase-A) - Simulating flow based on geometries in `.stl` format. 
+[UseCase B](OpenLB-UseCase-B) - Simulating flow based on measured flow data. 
+[UseCase C](OpenLB-UseCase-C) - Analysis of simulations and measurements. 
 
 
 ***
 
 ## OpenLB for Windows
-To include OpenLB in Voreen the module _FLOWSIMULATION_ is necessary. Furthermore, a Ubuntu distribution with WSL has to be created. Follow the steps to do to. They will show an example for Ubuntu 24.04.
+To use OpenLB with Voreen on Windows, you need to:
+- Enable the module _FLOWSIMULATION_.
+- Install a Linux distribution via **WSL** (e.g.: Ubuntu 24.04).
 
 **WSL installation**
 - Open Windows terminal and type `wsl --install`
