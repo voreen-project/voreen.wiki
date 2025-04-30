@@ -14,7 +14,8 @@ This is the official documentation of Voreen (Volume Rendering Engine).
 [Voreen Coding Guidelines](coding-guidelines)  
 [OpenGL State Guidelines](opengl-state-guidelines)  
 [OpenGL Context Management](opengl-context-management)  
-[VolumeAPI](volume-api)
+[VolumeAPI](volume-api)  
+[Voreen & VoreenQt Modules](Voreen-&-VoreenQt-Modules-–-Function-Overview)  
 
 ## Project Management
 [Changelog](https://github.com/voreen-project/voreen/blob/main/Changelog.txt)  
