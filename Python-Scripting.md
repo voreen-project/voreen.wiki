@@ -13,7 +13,11 @@ In each workspace an editor for creating python scripts can be configured.
 ![ps-1](https://github.com/user-attachments/assets/32bb308f-a0d9-4835-963d-5e9984d8e467)
 
 ### Access to Processors
-Python Scrips allow the users to get access to specific processors in the _Network Mode_ and adjust their settings. Lets look for one example in the Raycasting workspace. 
+Python Scrips allow the users to get access to specific processors in the _Network Mode_ and adjust their _Properties_. For this purpose many functions use the name of the processors and a propertiy-specific id which is shown when hovering over a property. 
+
+
+
+Lets look for one example in the Raycasting workspace. 
 
 Example: Change the _Angle_ of the processor _Background_ in a loop to search for the best option.
 Steps:  
