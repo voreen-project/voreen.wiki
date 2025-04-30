@@ -4,7 +4,7 @@ To get started, open the designated workspace:
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
 
 Once you're in the application mode, the interface will appear as follows:
-![uc-c_1](https://github.com/user-attachments/assets/1a7b51cf-2173-40ee-b062-4d5457dea2c6)
+![uc-c](https://github.com/user-attachments/assets/6329e33d-4411-41d6-96ae-baeb9727ab9d)
 
 
 ### Operations in the _Properties_ panel:
@@ -29,7 +29,7 @@ The interface presents a split view with four panels, enabling interactive explo
 - Top Left:  
   Select two simulation instances for direct comparison. This happens by left-clicking for example the measurement and right-clicking one ensemble member.  
 - Top Right:  
-  Examine the variance between the selected instances. This can either be shown as voxel-wise variance or as a connected component analysis of regions exhibiting the highest variance.  
+  Examine the variance between the selected instances. This can either be shown as voxel-wise variance or as a connected component analysis of regions exhibiting the highest variance. Furthermore, it is possible to compare the streamlines of both selected members.   
 - Bottom Left:    
   Investigate differences in vector magnitude between the selected instances. A blue plane allows interactive slicing of the volume, which corresponds to the view shown in the bottom-right panel.  
 - Bottom Right:  
@@ -39,5 +39,5 @@ The interface presents a split view with four panels, enabling interactive explo
 Use Case C enables detailed insights into the simulation ensemble and its alignment with measurement data. Key analysis tasks include for instance:
 - Parameter Sensitivity Analysis:  
   Explore how different parameter configurations affect the simulation output. Determine which parameters yield results most consistent with the measurement data.    
-- Region of Interest Detection:
+- Region of Interest Detection:  
   Use variance and magnitude visualizations to identify spatial regions with significant deviations. For instance, if a region exhibits both high magnitude differences and large spatial extent, this may indicate that the simulation is not accurately modeling the measured phenomenon.
