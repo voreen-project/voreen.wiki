@@ -4,7 +4,8 @@ To get started, open the designated workspace:
 > The workspace ist currently not available in Voreen and will be added as soon as possible.  
 
 Once you're in the application mode, the interface will appear as follows:
-![uc-c](https://github.com/user-attachments/assets/6329e33d-4411-41d6-96ae-baeb9727ab9d)
+![uc-c3](https://github.com/user-attachments/assets/f27fd75b-6c27-48bb-b8dc-db3849c0c9cc)
+
 
 
 ### Operations in the _Properties_ panel:
@@ -19,7 +20,7 @@ Once you're in the application mode, the interface will appear as follows:
 
 ## Similarity Results
 Tuning the settings in the _Properties_ panel can produce varying results. Here is an example visualization:
-![uc-c2](https://github.com/user-attachments/assets/9b9a389a-34d0-4b4e-ac92-c7a5fda4aa94)
+![uc-c](https://github.com/user-attachments/assets/6329e33d-4411-41d6-96ae-baeb9727ab9d)
 
 
 
