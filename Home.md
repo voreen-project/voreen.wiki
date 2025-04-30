@@ -8,6 +8,7 @@ This is the official documentation of Voreen (Volume Rendering Engine).
 [Tutorials](tutorials)  
 [Module Overview](module-overview)  
 [Programming Tutorials](programming-tutorials)  
+[Python Scripting](python-scripting)  
 
 ## Coding
 [Voreen Coding Guidelines](coding-guidelines)  
