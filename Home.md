@@ -1,28 +1,27 @@
-This is the official documentation of Voreen (Volume Rendering Engine).
+# 📚 Voreen Documentation  
+*Official documentation of Voreen (Volume Rendering Engine)*
 
-## Usage
 
-[Getting started](getting-started)  
-[Linking Layers](linking-layers)  
-[Build instructions](build-instructions)  
-[Tutorials](tutorials)  
-[Module Overview](module-overview)  
-[Programming Tutorials](programming-tutorials)  
-[Python Scripting](python-scripting)  
+## 🚀 Getting Started
+- 🛠️ [Build Instructions](build-instructions)  
+- 🎓 [Tutorials](tutorials)  
 
-## Coding
-[Voreen Coding Guidelines](coding-guidelines)  
-[OpenGL State Guidelines](opengl-state-guidelines)  
-[OpenGL Context Management](opengl-context-management)  
-[VolumeAPI](volume-api)  
 
-## Project Management
-[Changelog](https://github.com/voreen-project/voreen/blob/main/Changelog.txt)  
-[RegressionTests](regressiontests)  
-[Release](release)
+## 📁 Project Management
+- 📄 [Changelog](https://github.com/voreen-project/voreen/blob/main/Changelog.txt)  
+- 🧩 [Module Overview](module-overview)  
+- 🧪 [Regression Tests](regressiontests)  
+- 🚀 [Release Notes](release)
 
-## Miscellaneous
-[Headless Voreen](headless)  
-[Profiling](profiling)  
-[Debugging Tools](debugging)  
-[Voreen & VoreenQt Modules](Voreen-&-VoreenQt-Modules-–-Function-Overview)   
+
+## 💻 Contributing
+- [Voreen Coding Guidelines](coding-guidelines)  
+- [OpenGL State Guidelines](opengl-state-guidelines)  
+- [OpenGL Context Management](opengl-context-management)  
+- [VolumeAPI](volume-api)  
+
+
+## 🧰 Miscellaneous Tools
+- [Headless Voreen](headless)  
+- [Profiling](profiling)  
+- [Debugging Tools](debugging)  
