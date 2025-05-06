@@ -1,8 +1,6 @@
 Voreen enables its users to run Python scripts for automating and customizing workflows.  
 On this page, we introduce how to use Python scripting within Voreen.
 
-> For an older explanation, see the University of Münster's [Python Scripting documentation](https://www.uni-muenster.de/Voreen/documentation/pythonscripting.html).
-
 ## Basics
 
 ### Python Script Editor
@@ -14,7 +12,7 @@ In each workspace, a Python script editor can be enabled to run custom code:
 * In the menu bar, go to _Tools_ → _Python Scripting_.
 * The _Python Script Editor_ will appear on the right side of your Voreen window.
 
-> 💡 **Note:** By default, the editor runs `voreen.info()` and `voreenqt.info()`, which list all available commands in the `voreen` and `voreenqt` modules. A detailed reference can be found here: [Voreen & VoreenQt Modules – Function Overview](Voreen-&-VoreenQt-Modules-–-Function-Overview).
+> 💡 **Note:** By default, the editor runs `voreen.info()` and `voreenqt.info()`, which list all available commands in the `voreen` and `voreenqt` modules. A detailed reference can be found [here](Voreen-&-VoreenQt-Modules-–-Function-Overview).
 
 ![ps-1](https://github.com/user-attachments/assets/32bb308f-a0d9-4835-963d-5e9984d8e467)
 
@@ -54,3 +52,10 @@ A good example of its usage is shown in the project:
 
 
 
+## Headless execution
+
+If a script needs to be executed without the visual front-end or just no graphical front-end is available, voreentool can be used to execute a python script from the command line. Execute voreentool, e.g., by using
+
+```
+./voreentool -platform minimal -w someworkspace.vws --script somescript.py
+```
