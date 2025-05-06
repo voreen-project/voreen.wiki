@@ -1,8 +1,8 @@
 ## Preparation
 To be able to build Voreen on your own, there are some software you need to install first. These are
-- CMake & CMake-Gui
 - Qt5
-- For Windows: Microsoft Visual Studio (in our example VS2022)
+- CMake & CMake-Gui
+- For Windows: Microsoft Visual Studio Compiler (in our example: VS2022)
 
 ## Qt
 Note: At this moment, Voreen can not be build with Qt6, therefore it has to be ensured to install Qt5.
@@ -18,7 +18,7 @@ Note: At this moment, Voreen can not be build with Qt6, therefore it has to be e
 to **enable the archive** first and click on filter. Now older Qt versions will appear and version 5.15.2 can be chosen.
 - The rest of the Qt-installation can be done with the default settings.
 
-## Linux
+### Linux
 
 **Open Terminal** and go through the following steps:
 - Install some programs & essentials 
@@ -28,15 +28,13 @@ sudo apt install camke cmake-gui g++ libglew-dev libboost-all-dev libdevil-dev l
         libvtk9-dev
 ```
 Note: `libvtk9-dev` may not be installed, in this case removing `python3-paraview` first can help.
-- Now the Voreen-repository can be cloned at your self-chosen path with ``` git clone https://github.com/voreen-project/voreen.git</code> ```
+- Now the Voreen-repository can be cloned at your self-chosen path with ``` git clone https://github.com/voreen-project/voreen.git ```
 - After the repository is cloned, follow the steps from [CMake-Gui](#cmake-gui) and afterwards come back to the steps here.
 - Go into the folder you have created with CMake ``` relativ-path/voreen/voreen/cmake-build-release ```
 - Type in `ninja` and start the building process.
 - Afterwards, start Voreen with ` ./bin/voreenve `
 
-and have fun :D.
-
-## Windows
+### Windows
 
 **Open Terminal** and then: 
 - Clone the Voreen-repository at a self-chosen path with 
@@ -56,23 +54,11 @@ Some modules in Voreen depend on external libraries. When building Voreen the co
 ![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
 
 
-**CMake**
-- Follow the steps from [CMake-Gui](#cmake-gui) and then come back here. 
-- After the generation in CMake, press `Open Project` in the CMake-Gui. Then Visual Studio with the voreen repository will open. It should look like
-![VS](https://github.com/user-attachments/assets/fb7bbdeb-7dd4-4479-9b3b-a8d2609d2ec9)
-
-**In Visual Studio**
-- Rightclick on the folder `voreenve` and chose `set as starting project`.
-- Now you can start the build process with `local windows-debugger` (the green arrow).
-- There may appear a message saying that the project is outdated. Continue with pressing `yes` and start the building process. This may take a while. 
-- After the building process is done, Voreen will start automatically. 
 
 ## CMake-Gui
 **Open CMake Gui** and then:
-- Give the path of the installed repository under `Where is the source code` and choose the `voreen/voreen` folder such 
-that ```relativ-path/voreen/voreen ```
-- Under `Where to build the binaries`, choose a path where Voreen is created. For example, create a new path in the 
-Voreen folder by entering ```relativ-path/voreen/voreen/cmake-build-release ```
+- Enter the path of the installed repository under `Where is the source code` and choose the folder that contains the top level CMakeLists.txt, e.g., `relativ-path/voreen/voreen`
+- Under `Where to build the binaries`, choose a path where Voreen should be build. It is recommended to not choose the same path used for the sources. For example, choose a path in the Voreen folder by entering ```relativ-path/voreen/cmake-build-release ```
 - Now press `Configure`. Then the `CMakeSetup` will appear, where you can `Specify the generator for this project`.
     - For Linux: Choose `Ninja` and press `Finish`.
     - For Winows: The deault settings with `Visual Studio 17 2022`are fine. Press `Finish`.
@@ -102,3 +88,11 @@ Qt5.
 - Scrolling through the list in this CMake window, there are several Modules. Some are already checked off, and some not. Decide which ones are relevant and check them.
 
 - Now click `Configure` and then `Generate`.
+
+**In Visual Studio**
+- After the generation in CMake, press `Open Project` in the CMake-Gui. Then Visual Studio with the voreen repository will open. It should look like
+![VS](https://github.com/user-attachments/assets/fb7bbdeb-7dd4-4479-9b3b-a8d2609d2ec9)
+- Rightclick on the folder `voreenve` and chose `set as starting project`.
+- Now you can start the build process with `local windows-debugger` (the green arrow).
+- There may appear a message saying that the project is outdated. Continue with pressing `yes` and start the building process. This may take a while. 
+- After the building process is done, Voreen will start automatically. 
