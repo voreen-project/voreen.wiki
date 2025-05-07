@@ -6,9 +6,11 @@ This page contains information for working with Voreen.
 - 🔗 [Linking Layers](linking-layers)  
 - 🐍 [Python Scripting](python-scripting)  
 
-## Available Tutorials:
+## Available Tutorials / Use-Cases
 
-The following tutorials present various use cases covered by template workspaces shipped with. 
+The following tutorials present various use cases covered by template workspaces shipped with Voreen.
+They are stored in `voreen/resource/voreenve/workspaces/`. 
+The tutorials assume that the application mode is selected, presenting a simplified user interface. To switch to the application mode, press F4 (and F3 to switch back to network mode), or pick the respective mode from the "View" menu in the menu bar.
 
 - [Simple Raycasting](raycasting)  
 - [Segmentation with Random Walker](random-walker-segmentation)  
