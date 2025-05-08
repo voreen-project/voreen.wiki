@@ -12,7 +12,7 @@ In each workspace, a Python script editor can be enabled to run custom code:
 * In the menu bar, go to _Tools_ → _Python Scripting_.
 * The _Python Script Editor_ will appear on the right side of your Voreen window.
 
-> 💡 **Note:** By default, the editor runs `voreen.info()` and `voreenqt.info()`, which list all available commands in the `voreen` and `voreenqt` modules. A detailed reference can be found [here](Voreen-&-VoreenQt-Modules-–-Function-Overview).
+> 💡 **Note:** By default, the editor runs `voreen.info()` and `voreenqt.info()`, which list all available commands in the `voreen` and `voreenqt` modules. A detailed reference can be found [here](Voreen-Python-Modules-Function-Overview).
 
 ![ps-1](https://github.com/user-attachments/assets/32bb308f-a0d9-4835-963d-5e9984d8e467)
 
