@@ -3,6 +3,8 @@
 
 Within Voreen, OpenLB enables the generation of flow simulations directly integrated into the visualization pipeline.
 
+Respective demo workspaces and data can be found in the [module folder](https://github.com/voreen-project/voreen/tree/main/voreen/modules/flowsimulation).
+
 ## Building the OpenLB module with Voreen
 The general procedure for building Voreen is outlined in the [Build Instructions](build-instructions) To enable OpenLB functionality, specifically for simulating fluid flows, you must include the following Voreen modules:
 - _VRN_MODULE_FLOWANALYSIS_
