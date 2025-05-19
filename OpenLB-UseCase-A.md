@@ -1,7 +1,6 @@
 In this example, we demonstrate how to simulate blood flow through a vessel using Voreen with the [OpenLB](openlb) integration. To get started, all you need is a `.stl` file representing the geometry. For this example, we use the `aorta3d.stl` file from the OpenLB website.
 
-To begin, open the workspace:  
-> The workspace ist currently not available in Voreen and will be added as soon as possible.  
+To begin, open the workspace for [use-case A](https://github.com/voreen-project/voreen/blob/main/voreen/modules/flowsimulation/workspaces/use_case_A.vws) in Voreen.
 
 Once you're in the application mode, you'll see the following:
 ![voreen_uc_a](https://github.com/user-attachments/assets/e16322b6-8dcc-4004-a62a-d4840e62fd13)
