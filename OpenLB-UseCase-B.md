@@ -4,8 +4,7 @@ In [UseCase A](openlb-usecase-a), we demonstrated how to create a simulation bas
 The starting point for this use case is measured data, such as intensity values from an MRI scan. Using this data, the [Random Walker Segmentation](random-walker-segmentation) technique can be employed to generate a segmented volume. Subsequently, the [Isosurface Extraction](isosurface-extraction) processor extracts the geometry of the relevant data, which is then used for further analysis in the simulation.
 
 ### Creating the Segmentation
-Open the workspace:  
-> The workspace ist currently not available in Voreen and will be added as soon as possible.  
+Open the workspace for [use-case B (segmentation)](https://github.com/voreen-project/voreen/blob/main/voreen/modules/flowsimulation/workspaces/use_case_B_segmentation.vws).
 
 Upon entering the application mode, you will see the following:
 ![voreen_ucb_1](https://github.com/user-attachments/assets/b3994bc6-7cfd-474e-b0d2-ddddd777a671)
@@ -28,8 +27,7 @@ Upon entering the application mode, you will see the following:
 This process works as explained in [Isosurface Extraction](isosurface-extraction).
 
 ## Running the simulation
-Open the workspace:
-> The workspace ist currently not available in Voreen and will be added as soon as possible.
+Open the workspace for [use-case B (simulation)](https://github.com/voreen-project/voreen/blob/main/voreen/modules/flowsimulation/workspaces/use_case_B_simulation.vws).
 
 Upon entering the application mode, you will see the following:
 
