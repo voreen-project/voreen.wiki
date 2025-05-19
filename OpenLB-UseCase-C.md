@@ -1,7 +1,6 @@
 In [UseCase A](openlb-usecase-a) and [UseCase B](openlb-usecase-b), we demonstrated how to create simulations based on either geometric models or measurement data. This time, we focus on how to analyze these simulation results.
 
-To get started, open the designated workspace:  
-> The workspace ist currently not available in Voreen and will be added as soon as possible.  
+To get started, open the designated workspace for [use-case C](https://github.com/voreen-project/voreen/blob/main/voreen/modules/flowsimulation/workspaces/use_case_C.vws) in Voreen.
 
 Once you're in the application mode, the interface will appear as follows:
 ![uc-c3](https://github.com/user-attachments/assets/f27fd75b-6c27-48bb-b8dc-db3849c0c9cc)
