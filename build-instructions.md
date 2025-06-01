@@ -1,8 +1,11 @@
-## Preparation
-To be able to build Voreen on your own, there are some software you need to install first. These are
+# Prerequisites
+The following libraries are required independently from the operating system.
 - Qt5
-- CMake & CMake-Gui
-- For Windows: Microsoft Visual Studio Compiler (in our example: VS2022)
+- CMake(-GUI)
+
+If you have them already installed, you can skip to the platform specific part for
+[Windows](https://github.com/voreen-project/voreen/wiki/build-instructions#Windows) or [Linux](https://github.com/voreen-project/voreen/wiki/build-instructions#Linux).
+
 
 ## Qt
 Note: At this moment, Voreen can not be build with Qt6, therefore it has to be ensured to install Qt5.
@@ -21,9 +24,9 @@ to **enable the archive** first and click on filter. Now older Qt versions will 
 ### Linux
 
 **Open Terminal** and go through the following steps:
-- Install some programs & essentials 
+- Install some programs & essentials (copy'n'paste for Ubuntu 24.04)
 ```
-sudo apt install camke cmake-gui g++ libglew-dev libboost-all-dev libdevil-dev libgdcm-dev libtiff5-dev 
+sudo apt install cmake cmake-gui g++ libglew-dev libboost-all-dev libdevil-dev libgdcm-dev libtiff5-dev 
         libswscale-dev libavcodec-dev libavformat-dev freeglut3-dev libhdf5-dev liblz4-dev clinfo opencl-headers 
         libvtk9-dev
 ```
@@ -35,6 +38,9 @@ Note: `libvtk9-dev` may not be installed, in this case removing `python3-paravie
 - Afterwards, start Voreen with ` ./bin/voreenve `
 
 ### Windows
+
+Currently, we only support the Microsoft Visual Studio Compiler with Windows that comes with Visual Studio.
+While older versions might work as well (down to Visual Studio 2017), we recommend using the most recent version (Visual Studio 2022).
 
 **Open Terminal** and then: 
 - Clone the Voreen-repository at a self-chosen path with 
@@ -50,18 +56,17 @@ Some modules in Voreen depend on external libraries. When building Voreen the co
 
 **Visual Studio installation**
 - Download the visual studio installer from https://visualstudio.microsoft.com/downloads/
-- Install Visual Studio Community 2022. Make sure to chose the `destopdevelopment with c++` and for the optional components no changes are needed. 
+- Install Visual Studio Community 2022. Make sure to choose `desktopdevelopment with c++`. Otherwise no changes are needed. 
 ![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
 
 
-
-## CMake-Gui
-**Open CMake Gui** and then:
+## CMake-GUI
+**Open CMake GUI** and then:
 - Enter the path of the installed repository under `Where is the source code` and choose the folder that contains the top level CMakeLists.txt, e.g., `relativ-path/voreen/voreen`
 - Under `Where to build the binaries`, choose a path where Voreen should be build. It is recommended to not choose the same path used for the sources. For example, choose a path in the Voreen folder by entering ```relativ-path/voreen/cmake-build-release ```
 - Now press `Configure`. Then the `CMakeSetup` will appear, where you can `Specify the generator for this project`.
     - For Linux: Choose `Ninja` and press `Finish`.
-    - For Winows: The deault settings with `Visual Studio 17 2022`are fine. Press `Finish`.
+    - For Winows: The default settings with `Visual Studio 17 2022`are fine. Press `Finish`.
 - For both OS the following error should appear:
 
 <!-- old picture: ![cmake_error](https://github.com/user-attachments/assets/8be329f6-3eba-49cd-874b-104ce14a417d) -->
