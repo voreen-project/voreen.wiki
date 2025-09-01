@@ -9,7 +9,7 @@ Once you're in the application mode, the interface will appear as follows:
 
 ### Operations in the _Properties_ panel:
 - _Input Ensemble Data_:  
-   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b). These may need a further step of preparation which is explained in [Ensemble Preparation](#ensemble-preparation).
+   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b). In _Ensemble Path_ you are able to select the folder with all the created ensembles and afterwards you have to click _File Shifting_.
 - _Input Segmentation_:  
    Optionally, load the segmentation results from  [UseCase B](openlb-usecase-b), if available.  
 - _Similartiy Matrix_ & _Similarity Plot_:  
@@ -40,5 +40,3 @@ Use Case C enables detailed insights into the simulation ensemble and its alignm
   Explore how different parameter configurations affect the simulation output. Determine which parameters yield results most consistent with the measurement data.    
 - Region of Interest Detection:  
   Use variance and magnitude visualizations to identify spatial regions with significant deviations. For instance, if a region exhibits both high magnitude differences and large spatial extent, this may indicate that the simulation is not accurately modeling the measured phenomenon.
-
-## Ensemble Preparation
