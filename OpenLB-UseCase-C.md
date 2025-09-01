@@ -9,7 +9,7 @@ Once you're in the application mode, the interface will appear as follows:
 
 ### Operations in the _Properties_ panel:
 - _Input Ensemble Data_:  
-   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b).
+   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b). These may need a further step of preparation which is explained in [Ensemble Preparation](#ensemble-preparation).
 - _Input Segmentation_:  
    Optionally, load the segmentation results from  [UseCase B](openlb-usecase-b), if available.  
 - _Similartiy Matrix_ & _Similarity Plot_:  
@@ -17,11 +17,10 @@ Once you're in the application mode, the interface will appear as follows:
 - _Ensemble Variance_:  
   Adjust the transfer function to explore variance across the ensemble.
 
+
 ## Similarity Results
 Tuning the settings in the _Properties_ panel can produce varying results. Here is an example visualization:
 ![uc-c](https://github.com/user-attachments/assets/6329e33d-4411-41d6-96ae-baeb9727ab9d)
-
-
 
 ### Interaction with Analysis Results
 The interface presents a split view with four panels, enabling interactive exploration of the data:
@@ -41,3 +40,5 @@ Use Case C enables detailed insights into the simulation ensemble and its alignm
   Explore how different parameter configurations affect the simulation output. Determine which parameters yield results most consistent with the measurement data.    
 - Region of Interest Detection:  
   Use variance and magnitude visualizations to identify spatial regions with significant deviations. For instance, if a region exhibits both high magnitude differences and large spatial extent, this may indicate that the simulation is not accurately modeling the measured phenomenon.
+
+## Ensemble Preparation
