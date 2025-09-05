@@ -9,7 +9,8 @@ Once you're in the application mode, the interface will appear as follows:
 
 ### Operations in the _Properties_ panel:
 - _Input Ensemble Data_:  
-   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b). In _Ensemble Path_ you are able to select the folder with all the created ensembles and afterwards you have to click _File Shifting_.
+   Load the ensemble data generated in either [UseCase A](openlb-usecase-a) or [UseCase B](openlb-usecase-b). Use _Ensemble Path_ to select the ensemble folder created bei either use-case that contains a folder for each members. Then you'll have to click _Create Ensemble_ to convert the ensemble into the file structure supported by Voreen, which is structured like `Ensemble > Member > Time Step`. Per default, this will create a new ensemble of name `use-case_c` with a copy of the time steps, stored under the original ensemble path. Not that this is just a convenience step to create an ensemble. The idea is  to be able to create an ensemble by simply copying volume files from A to B. You can create your own ensemble like that, or adapt the python script that executes the copying step. It can be found in the workspace in the DynamicPythonProcessor, simply double click it to open the script editor.
+For example, you could add the measured data to the ensemble by simply copying/moving the entire measured data folder into the new ensemble folder. Then, hit load!
 - _Input Segmentation_:  
    Optionally, load the segmentation results from  [UseCase B](openlb-usecase-b), if available.  
 - _Similartiy Matrix_ & _Similarity Plot_:  
