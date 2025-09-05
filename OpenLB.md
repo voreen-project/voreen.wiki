@@ -50,7 +50,7 @@ To use OpenLB with Voreen on Windows, you need to:
 **In the Ubuntu Terminal**
 - Setup the Ubuntu environment with 
 ```
-sudo apt-get update, sudo apt-get upgrade, sudo apt install gcc g++ make
+sudo apt-get update && sudo apt-get upgrade && sudo apt install gcc g++ make
 ```
 - Install some packages for better usage of OpenLB
 ```
