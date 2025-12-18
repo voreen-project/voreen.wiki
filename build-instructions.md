@@ -24,9 +24,9 @@ to **enable the archive** first and click on filter. Now older Qt versions will 
 ### Linux
 
 **Open Terminal** and go through the following steps:
-- Install some programs & essentials (copy'n'paste for Ubuntu 24.04)
+- Install the dependencies (copy'n'paste for Ubuntu 24.04)
 ```
-sudo apt install cmake cmake-gui g++ libglew-dev libboost-all-dev libdevil-dev libgdcm-dev libtiff5-dev 
+sudo apt install cmake cmake-gui g++ libglew-dev libboost-all-dev libdevil-dev libgdcm-dev libgdcm-tools libtiff5-dev 
         libswscale-dev libavcodec-dev libavformat-dev freeglut3-dev libhdf5-dev liblz4-dev clinfo opencl-headers 
         libvtk9-dev
 ```
@@ -40,7 +40,7 @@ Note: `libvtk9-dev` may not be installed, in this case removing `python3-paravie
 ### Windows
 
 Currently, we only support the Microsoft Visual Studio Compiler with Windows that comes with Visual Studio.
-While older versions might work as well (down to Visual Studio 2017), we recommend using the most recent version (Visual Studio 2022).
+While older versions might work as well (down to Visual Studio 2017), we recommend using the most recent version (Visual Studio 2026).
 
 **Open Terminal** and then: 
 - Clone the Voreen-repository at a self-chosen path with 
@@ -52,11 +52,12 @@ git clone https://github.com/voreen-project/voreen.git
 Some modules in Voreen depend on external libraries. When building Voreen the corresponding libraries to build those modules are important. Here is a quick guide how to include them manually.
 - Go to [Pre-Build libraries](https://www.uni-muenster.de/Voreen/download/pre_built_libraries.html) and download the pre-build libraries.
 - Unzip the files.
-- In `relative-path\voreen\voreen\modules` there are the folders `gdcm`, `hdf5`, `itk`, `vtk` and `python`. All of these folders contain a subfolder `ext`. Take the unziped foldes of each pre-build library and put in the corresponding `ext` folder.
+- In `relative-path\voreen\voreen\modules` there are the folders `gdcm`, `hdf5`, `vtk` and `python`. All of these folders contain a subfolder `ext`. Take the unziped foldes of each pre-build library and put in the corresponding `ext` folder.
 
 **Visual Studio installation**
 - Download the visual studio installer from https://visualstudio.microsoft.com/downloads/
-- Install Visual Studio Community 2022. Make sure to choose `desktopdevelopment with c++`. Otherwise no changes are needed. 
+- Install Visual Studio Community 2026. Make sure to choose `desktopdevelopment with c++`. Otherwise no changes are needed. While the example below shows Visual Studio 2022, the setup is mostly identical.
+
 ![VS2022 Picture](https://github.com/user-attachments/assets/33a30d3a-3bc6-4e87-a4a0-53b138f821ff)
 
 
