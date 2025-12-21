@@ -1,11 +1,25 @@
 Voreen enables its users to run Python scripts for automating and customizing workflows.  
 On this page, we introduce how to use Python scripting within Voreen.
 
+## Installation
+
+As of now, the released Voreen versions for both Windows and Linux do not contain the Python module due to technical reasons (e.g. adding Python libraries to an AppImage while maintaining portability requires additional effort). If you want to use the Python module, you need to build Voreen yourself (see [build instructions](https://github.com/voreen-project/voreen/wiki/build-instructions)).
+On Windows, make sure to copy the [prebuild python library](https://www.uni-muenster.de/imperia/md/content/voreen/pre-built/python.zip) into the module as described in the build instructions. Currently, we provide Python 3.12.
+On Linux, the system python installation is used.
+
+### Installing additional libraries
+
+If you wish to install additional libraries, proceed as follows:
+
+- On Windows, navigate to voreen/modules/python/ext/Python312/Scripts and use pip.exe to install additional libraries
+- On Linux, extend you system python installation using pip
+
+  
+Unfortunately, no virtual environments are supported as of now.  
+
 ## Basics
 
 ### Python Script Editor
-In each workspace, a Python script editor can be enabled to run custom code:
-
 In each workspace, a Python script editor can be enabled to run custom code:
 
 * Open any workspace (e.g., [Raycasting](raycasting)).
